@@ -1,0 +1,6 @@
+{
+  "ingredify": {
+    "type": "http",
+    "url": "https://ingredify.one/mcp/claude"
+  }
+}

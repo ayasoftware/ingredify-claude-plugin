@@ -1,0 +1,24 @@
+{
+  "name": "ingredify",
+  "displayName": "Ingredify",
+  "version": "1.0.0",
+  "description": "Check food labels against your Ingredify allergy profile, break down their ingredients and grade their nutrition facts. Requires an Ingredify account, which is free to create.",
+  "author": {
+    "name": "Ayasoftware",
+    "url": "https://ingredify.one"
+  },
+  "homepage": "https://ingredify.one/allergens-checker#ai-assistants",
+  "repository": "https://github.com/ayasoftware/ingredify-claude-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://ingredify.one/privacy-policy",
+  "keywords": [
+    "allergies",
+    "allergens",
+    "food labels",
+    "ingredients",
+    "vegan",
+    "palm oil",
+    "nutrition facts",
+    "nutrition score"
+  ]
+}
